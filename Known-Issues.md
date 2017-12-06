@@ -1,0 +1,1 @@
+A couple of issues that I ran into while doing this project was not really understanding VHDL well enough for what I had originally wanted to do. The first issue was getting the VGA connection to work, which ended up taking a lot more time than I had planned to figure out. 
