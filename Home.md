@@ -1,1 +1,1 @@
-Welcome to the ECE-287-Project wiki!
+My project consists of multiple squares in an optical illusion where the user uses a series of button presses and switches in order to change the location of a few squares to create a different image/optical illusion. There is a limited number of times that the user can change the image, then they are required to use the restart switch to explore different images. 
