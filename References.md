@@ -1,4 +1,8 @@
+Link:
 [VGA Connection Video](https://www.youtube.com/watch?v=eJMYVLPX0no)
+
+Link:
+[Stack Over Flow Image](https://stackoverflow.com/questions/19480588/vga-text-display-using-vhdl-on-de1)
 
 This is the Code from the video
 
