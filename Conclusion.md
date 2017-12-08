@@ -1,0 +1,1 @@
+My overall view of this project was the initial planning of it, though I had a difficult time of coming up with an initial project, I enjoyed the planning and the evolving of my idea. Though I'm still not a big fan of VHDL, though that is partly because I am still new to the language and very confused.
